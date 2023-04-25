@@ -1,6 +1,6 @@
 **Note:** The contents of the current page will be developed as the study advances. 
 
----
+
 ### **HTTP (Hyper Text Transfer Protocol)** 
 
 80
@@ -8,15 +8,15 @@
 ### **HTTPS (Hyper Text Transfer Protocol Secure)** 
 
 443
-
+---
 ### **Telnet:** 
 
 23
-
+---
 ### **SSH (Secure Shell)** 
 
 22
-
+---
 ### **RDP (Remote Deskptop Protocol)** 
 
 3389
