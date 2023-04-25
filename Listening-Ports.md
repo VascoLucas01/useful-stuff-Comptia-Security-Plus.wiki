@@ -5,11 +5,13 @@
 
 80
 ---
+
 ### **HTTPS (Hyper Text Transfer Protocol Secure)** 
 
 443
 ---
-### **Telnet:** 
+
+### **Telnet** 
 
 23
 ---
