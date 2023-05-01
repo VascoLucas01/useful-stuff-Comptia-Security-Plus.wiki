@@ -53,3 +53,19 @@ The Recovery Time Objective (RTO) is the amount of time that the organization ca
 
 The Recovery Point Objective (RPO) is the amount of data that the organization can tolerate losing during an outage.
 
+## **PII**
+
+Personally Identifiable Information (PII) includes any information that uniquely identifies an individual person, including customers, employees, and third parties.
+
+## **PHI**
+
+Protected Health Information (PHI) includes medical records maintained by healthcare providers and other organizations that are subject to the Health Insurance Portability and Accountability Act (HIPAA).
+
+## **GDPR**
+
+General Data Protection Regulation.
+
+## **DPO**
+
+Data Protection Officer.
+
