@@ -1,4 +1,132 @@
-# **Risk Management and Privacy**
+# **Chapter 16 - Security Policies, Standards, and Compliance**
+***
+
+## **NIST**
+
+National Institute of Standards and Technology.
+
+## **ISO**
+
+International Organization for Standardization.
+
+## **CISO**
+
+Chief Information Security Officer.
+
+## **CEO**
+
+Chief Executive Officer.
+
+## **CIO**
+
+Chief Information Officer.
+
+## **OCIO**
+
+Office of the Chief Information Officer.
+
+## **CMS**
+
+Centers for Medicare & Medicaid Services.
+
+## **AUP**
+
+Acceptable Use Policy (AUP) that provides network and system users with clear direction on permissible uses of information resources.
+
+## **DPL**
+
+Data Protection Level.
+
+## **PFI**
+
+Payment Card Industry Forensic Investigators.
+
+## **CBT**
+
+Computer-based training.
+
+## **CTF**
+
+Capture The Flag.
+
+## **MSA**
+
+Master Service Agreements (MSA) provide an umbrella contract for the work that a vendor does with an organization over an extended period of time. The MSA typically includes detailed security and privacy requirements. Each time the organization enters into a new project with the vendor , they may then create a Statement Of Work (SOW) that contains project-specific details and references the MSA.
+
+## **SLA**
+
+Service Level Agreements (SLA) are written contracts that specify the conditions of service that will be provided by the vendor and the remedies available to the customer if the vendor fails to meet the SLA.
+
+## **MOU**
+
+Memorandum Of Understanding (MOU) is a letter written to document aspects of the relationship. MOUs are an informal mechanism that allows the parties to document their relationship to avoid future misunderstandings. MOUs are commonly used in cases where as internal service provider is offering a service to a customer that is in a different business unit of the same company.
+
+## **(BPAs)**
+
+Business Partnership Agreements (BPAs) exist when two organizations agree to do business with each other in a partnership.
+
+## **Product's EOL**
+
+Product's End Of Life.
+
+## **Service's EOSL**
+
+Service's End Of Service Life.
+
+## **NDA**
+
+Nondisclosure Agreements (NDAs) require that employees protect any confidential information that they gain access to in the course of their employment. Organizations normally ask new employees to sigh a NDA upon hire and +eriodically remind employees of their responsibilities under the NDA. Offboarding process often involve exit interviews that include a final reminder of the employee's res+onsibility to abide by the terms of the NDA even after the end of their affliation with the organization.
+
+## **HIPAA**
+
+Health Insurance Portability and Accountability Act.
+
+## **PCI DSS**
+
+Payment Card Industry Data Security Standard.
+
+## **GLBA**
+
+Gramm-Leach-Bliley Act.
+
+## **SOX**
+
+Sarbanes-Oxley.
+
+## **GDPR**
+
+General Data Protection Regulation.
+
+## **FERPA**
+
+Family Educational Rights and Privacy Act.
+
+## **AM**
+
+Asset Management.
+
+## **CSF**
+
+Cybersecurity Framework.
+
+## **(RFM)** 
+
+Risk Management Framework.
+
+> The RFM is a formal process for implementing security controls and authorizing system use, whereas the CSF provides a broad structure for cybersecurity controls.
+
+## **CIS**
+
+Center of Internet Security.
+
+## **SOC**
+
+Service Organization Controls.
+
+## **AICPA**
+
+American Institute of Certified Public Accountant.
+# **Chapter 17 - Risk Management and Privacy**
 ***
 
 ## **ERM** 
