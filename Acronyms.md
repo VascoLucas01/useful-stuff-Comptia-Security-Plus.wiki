@@ -197,3 +197,16 @@ General Data Protection Regulation.
 
 Data Protection Officer.
 
+# **Additional Acronyms**
+
+## **SOC**
+
+Security Operations Center
+
+## **GSOC**
+
+Global Security Operations Centers
+
+## **ISOC**
+
+Information security operations center
