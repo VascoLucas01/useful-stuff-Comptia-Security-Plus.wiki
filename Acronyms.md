@@ -1,3 +1,116 @@
+# **Chapter 07 - Cryptography and the Public Key Infrastructure**
+***
+
+## **DES**
+
+Data Encryption Standard
+
+## **ECB**
+
+Electronic Codebook
+
+## **CBC**
+
+Cipher Block Chaining
+
+## **CFB**
+
+Cipher Feedback
+
+## **OFB**
+
+Output Feedback
+
+## **CTR**
+
+Counter
+
+## **AES**
+
+Advanced Exncryption Standard
+
+## **ECC**
+
+Elliptic Curve Cryptography
+
+## **SHA**
+
+Secure Hash Algorithm
+
+## **SHS**
+
+Secure Hash Standard
+
+## **FIPS**
+
+Federal Information Processing Standard
+
+## **HMAC**
+
+Hashed Message Authentication Code
+
+## **DSS**
+
+Digital Signature Standard
+
+## **RSA**
+
+Rivest, Shamir, Adleman
+
+## **PKI**
+
+Public Key Infrastructure
+
+## **CA**
+
+Certificate Authority
+
+## **CN**
+
+Common Name
+
+## **SAN**
+
+Subject Alternative Names
+
+## **RA**
+
+Registration Authority
+
+## **CSR**
+
+Certificate Signing Request
+
+## **DV**
+
+Domain Validation certificate
+
+## **EV**
+
+Extended Validation certificate
+
+## **CRL**
+
+Certificate Revocation List
+
+## **OCSP**
+
+Online Certificate Status Protocol
+
+## **DER**
+
+Distinguised Encoding Rules
+
+## **PEM**
+
+Privacy Enhanced Mail
+
+## **PFX**
+
+Personal Information Exchange
+
+ 
+
 # **Chapter 16 - Security Policies, Standards, and Compliance**
 ***
 
