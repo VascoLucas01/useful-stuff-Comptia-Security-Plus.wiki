@@ -214,3 +214,11 @@ Information Security Operations Center
 ## **SIEM**
 
 Security Information Event Management
+
+## **NIDS**
+
+Network Intrusion Detection System
+
+## **HIDS**
+
+Host Intrusion Detection Systems
