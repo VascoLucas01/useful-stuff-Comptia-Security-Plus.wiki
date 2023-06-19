@@ -5,7 +5,7 @@ B. Reduced network performance
 C. Possible data leakage
 D. Potential for decreased productivity
 
-> ANSWER: C
+> **ANSWER:** C
 
 ## **2. A security analyst observes a huge amount of ICMP echo reply (ping) traffic coming from multiple sources to a single destination within the network. What type of attack is most likely occurring?**
 
@@ -14,9 +14,9 @@ B. Smurf attack
 C. Fraggle attack
 D. Ping of Death attack
 
-> ANSWER: B
+> **ANSWER:** B
 
-> **Justification:**
+> **JUSTIFICATION:**
 
 > A. A man-in-the-middle attack is a where the attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other, as the attacker has inserted themselves between the two parties. [Wikipedia](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
 
