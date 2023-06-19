@@ -1,8 +1,11 @@
 ## **1. A company is considering implementing a BYOD policy. What is the most significant security risk to consider?**
 
 A. Increased hardware costs
+
 B. Reduced network performance
+
 C. Possible data leakage
+
 D. Potential for decreased productivity
 
 > **ANSWER:** C
@@ -10,8 +13,11 @@ D. Potential for decreased productivity
 ## **2. A security analyst observes a huge amount of ICMP echo reply (ping) traffic coming from multiple sources to a single destination within the network. What type of attack is most likely occurring?**
 
 A. Man-in-the-Middle attack
+
 B. Smurf attack
+
 C. Fraggle attack
+
 D. Ping of Death attack
 
 > **ANSWER:** B
