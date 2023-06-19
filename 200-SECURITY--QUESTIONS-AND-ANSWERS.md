@@ -106,10 +106,64 @@ D. Contain the compromise
 
 > **EXTRA NOTES**
 
-> Incident Response Cycle:
+> **Incident Response Cycle:**
 > 1. Preparation
 > 2. Identification
 > 3. Containment
 > 4. Eradication
 > 5. Recovery
 > 6. Lessons Learned
+
+## **9. Which of the following is considered an example of a technical control?**
+
+A. Security policy
+
+B. User training
+
+C. Firewall
+
+D. Background checks
+
+> **ANSWER:** C
+
+## **10. A company has implemented a system to centralize the management of user credentials. What is this system known as?**
+
+A. Network Access Control (NAC)
+
+B. Security Information and Event Management (SIEM)
+
+C. Identity and Access Management (IAM)
+
+D. Data Loss Prevention (DLP)
+
+> **ANSWER:** C
+
+## **11. What is the primary purpose of a Web Application Firewall (WAF)?**
+
+A. Block malicious IP addresses
+
+B. Protect against SQL injection and XSS attacks
+
+C. Filter out spam emails
+
+D. Provide VPN access for remote users
+
+> **ANSWER:** B
+
+> **EXTRA NOTES**
+
+> **WAF (Web Application Firewall)**
+
+> It helps protect web applications by filtering and monitoring HTTP traffic between a web application and the Internet. It typically protects web applications from attacks such as cross-site forgery, XSS, SQL injection, among others. A WAF is a protocol layer 7 defense, and is not designed to defend against all types of attacks. By deploying a WAF in front of a web application, a shield is placed between the web application and the Internet. While a proxy server protects a client machine's identity by using an intermediary, a WAF is a type of reverse-proxy, protecting the server from exposure by having clients pass through the WAF before reaching the server.
+
+# **12. What is the main difference between a worm and a virus?**
+
+A. A worm is always malicious, while a virus can be benign
+
+B. A virus requires user action to spread, while a worm can spread by itself
+
+C. A worm can be programmed, while a virus cannot
+
+D. A virus targets the operating system, while a worm targets applications
+
+> **ANSWER:** B
