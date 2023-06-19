@@ -32,3 +32,50 @@ D. Ping of Death attack
 
 > D. A Ping of Death attack is a type of cyber attack that exploits vulnerabilities in the Internet Control Message Protocol (ICMP) protocol. In this attack, an attacker sends an oversized or malformed ICMP packet, typically a large ICMP echo request (ping) packet, to a target system. The packet is intentionally designed to exceed the maximum allowable size of 65,535 bytes. When the target system receives and tries to process this oversized packet, it can lead to buffer overflow or other memory-related issues, potentially causing the system to crash, become unstable, or even allow remote code execution. The Ping of Death attack exploits a weakness in the target system's ability to handle such large or malformed ICMP packets, leading to disruption or compromise of the targeted system.
 
+## **3. Which protocol is vulnerable to sniffing attacks because it transmits usernames and passwords in cleartext?**
+
+A. SSH
+
+B. FTP
+
+C. HTTPS
+
+D. SNMP
+
+> **ANSWER:** B
+
+## **4. A company has a policy that requires all mobile devices to be encrypted. What is the primary purpose of this policy?**
+
+A. To prevent data loss if a device is physically lost or stolen
+
+B. To ensure the devices cannot be used for personal tasks
+
+C. To prevent unauthorized access to the corporate Wi-Fi network
+
+D. To ensure all software on the devices is up to date
+
+> **ANSWER:** A
+
+## **5. A cybersecurity analyst is reviewing a series of failed login attempts on the company's user portal. The attempts appear to be using common usernames and passwords. Which type of attack is most likely being attempted?**
+
+A. DDoS attack
+
+B. Phishing attack
+
+C. Brute force attack
+
+D. Watering hole attack
+
+> **ANSWER:** C
+
+## **6. Which of the following symmetric encryption algorithms is considered to be the most secure?**
+
+A. DES
+
+B. RC4
+
+C. AES
+
+D. 3DES
+
+> **ANSWER:** C
