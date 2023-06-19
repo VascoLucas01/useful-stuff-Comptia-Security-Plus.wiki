@@ -5,7 +5,7 @@ B. Reduced network performance
 C. Possible data leakage
 D. Potential for decreased productivity
 
-Answer: C
+> Answer: C
 
 ## **2. A security analyst observes a huge amount of ICMP echo reply (ping) traffic coming from multiple sources to a single destination within the network. What type of attack is most likely occurring?**
 
