@@ -79,3 +79,37 @@ C. AES
 D. 3DES
 
 > **ANSWER:** C
+
+## **7. What does a rootkit primarily target?**
+
+A. Network traffic
+
+B. User data
+
+C. Operating system
+
+D. Firewall rules
+
+> **ANSWER:** C
+
+## **8. A cybersecurity analyst has discovered that an attacker has been moving laterally within the network. What is the BEST next step?**
+
+A. Implement a honeypot
+
+B. Disconnect the entire network
+
+C. Perform a risk assessment
+
+D. Contain the compromise
+
+> **ANSWER:** D
+
+> **EXTRA NOTES**
+
+> Incident Response Cycle:
+> 1. Preparation
+> 2. Identification
+> 3. Containment
+> 4. Eradication
+> 5. Recovery
+> 6. Lessons Learned
