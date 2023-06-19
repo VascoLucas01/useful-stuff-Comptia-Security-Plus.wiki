@@ -167,3 +167,55 @@ C. A worm can be programmed, while a virus cannot
 D. A virus targets the operating system, while a worm targets applications
 
 > **ANSWER:** B
+
+## **13. Which of the following is a type of public key infrastructure (PKI) attack where the attacker redirects the user to a malicious website that appears to be legitimate?**
+
+A. Replay attack
+
+B. Pharming attack
+
+C. Session hijacking
+
+D. Man-in-the-Middle attack
+
+## **14. A system administrator finds a file on a user's desktop that appears to contain a list of passwords for various company systems. What type of attack has likely occurred?**
+
+A. Password spraying
+
+B. Credential harvesting
+
+C. Rainbow table attack
+
+D. Birthday attack
+
+## **15. A company has implemented a system that uses a single secure private key to encrypt and decrypt messages. What type of encryption system is this?**
+
+A. Asymmetric encryption
+
+B. Symmetric encryption
+
+C. Hash function
+
+D. Digital signature
+
+## **16. A security analyst is examining logs and notices a large number of HTTP GET and POST requests from an IP address that doesn't belong to the company. What type of attack is likely occurring?**
+
+A. DNS poisoning
+
+B. ARP spoofing
+
+C. SQL injection
+
+D. Directory traversal
+
+## **17. A DDoS attack is overwhelming the company's website. Which of the following would be the most effective way to mitigate this attack?**
+
+A. Install a more powerful server
+
+B. Increase the bandwidth of the Internet connection
+
+C. Implement rate limiting
+
+D. Block all incoming traffic
+
+
