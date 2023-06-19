@@ -1,0 +1,28 @@
+## **1. A company is considering implementing a BYOD policy. What is the most significant security risk to consider?**
+
+A. Increased hardware costs
+B. Reduced network performance
+C. Possible data leakage
+D. Potential for decreased productivity
+
+Answer: C
+
+## **2. A security analyst observes a huge amount of ICMP echo reply (ping) traffic coming from multiple sources to a single destination within the network. What type of attack is most likely occurring?**
+
+A. Man-in-the-Middle attack
+B. Smurf attack
+C. Fraggle attack
+D. Ping of Death attack
+
+Answer: B
+
+Justification:
+
+A. A man-in-the-middle attack is a where the attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other, as the attacker has inserted themselves between the two parties. [Wikipedia](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
+
+B. A Smurf attack is a type of network-based DDoS (Distributed Denial of Service) attack in which an attacker sends a large number of ICMP (Internet Control Message Protocol) echo request packets to a network's broadcast address using a spoofed source IP address. The network then responds by sending ICMP echo reply packets to the victim's IP address, overwhelming the victim's network and causing it to become unresponsive. By amplifying the attack through the broadcast address, the attacker can magnify the impact of their assault and potentially disrupt the targeted network's normal operations.
+
+C. A Fraggle attack is similar to a Smurf attack, but instead of using ICMP packets, it utilizes UDP (User Datagram Protocol) packets.
+
+D. A Ping of Death attack is a type of cyber attack that exploits vulnerabilities in the Internet Control Message Protocol (ICMP) protocol. In this attack, an attacker sends an oversized or malformed ICMP packet, typically a large ICMP echo request (ping) packet, to a target system. The packet is intentionally designed to exceed the maximum allowable size of 65,535 bytes. When the target system receives and tries to process this oversized packet, it can lead to buffer overflow or other memory-related issues, potentially causing the system to crash, become unstable, or even allow remote code execution. The Ping of Death attack exploits a weakness in the target system's ability to handle such large or malformed ICMP packets, leading to disruption or compromise of the targeted system.
+
