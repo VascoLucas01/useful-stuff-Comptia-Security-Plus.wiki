@@ -222,7 +222,7 @@ C. SQL injection
 
 D. Directory traversal
 
-> **ANSWER:** 
+> **ANSWER:** C
 
 > **JUSTIFICATION:**
 
@@ -245,3 +245,127 @@ C. Implement rate limiting
 D. Block all incoming traffic
 
 > **ANSWER:** C
+
+## **18. What is the primary purpose of a VLAN?**
+
+A. To increase the speed of the network
+
+B. To separate network traffic
+
+C. To add additional devices to the network
+
+D. To secure wireless connections
+
+> **ANSWER:** B
+
+## **19. Which of the following is a risk associated with cloud computing?**
+
+A. Increased cost
+
+B. Limited scalability
+
+C. Vendor lock-in
+
+D. Lack of control over physical security
+
+> **ANSWER:** C
+
+> **EXTRA NOTES**
+
+> C. Vendor lock-in refers to a situation where the cost of switching to a different vendor is so high that the customer is essentially stuck with the original vendor. Because of financial pressures, an insufficient workforce, or the need to avoid interruptions to business operations, the customer is "locked in" to what may be an inferior product or service.
+
+## **20. An employee receives an email that appears to be from the CEO asking for sensitive company information. What type of attack is this an example of?**
+
+A. Phishing
+
+B. Vishing
+
+C. Whaling
+
+D. Spear phishing
+
+> **ANSWER:** C
+
+## **21. Which form of authentication is based on something the user has?**
+
+A. Password
+
+B. Fingerprint
+
+C. Security token
+
+D. PIN
+
+> **ANSWER:** C
+
+## **22. Which of the following is the most critical step in responding to a security incident?**
+
+A. Reporting the incident to law enforcement
+
+B. Notifying customers of the incident
+
+C. Documenting the incident
+
+D. Identifying the root cause of the incident
+ 
+> **ANSWER:** C
+
+## **23. Which of the following is NOT a characteristic of a zero-day vulnerability?**
+
+A. It is unknown to the software vendor
+
+B. There is no patch available
+
+C. It is often exploited by hackers
+
+D. It is easy to detect
+
+> **ANSWER:** D
+
+## **24. Which technology is used to separate a physical server into multiple virtual servers?**
+
+A. VPN
+
+B. VLAN
+
+C. Hypervisor
+
+D. Proxy server
+
+> **ANSWER:** C
+
+## **25. Which of the following is a security advantage of using a virtual private network (VPN)?**
+
+A. It increases network speed
+
+B. It encrypts data in transit
+
+C. It prevents DDoS attacks
+
+D. It eliminates the need for firewalls
+
+> **ANSWER:** B
+
+## **26. A security analyst has detected an anomaly in network traffic. Which tool would be best suited to further investigate this issue?**
+
+A. Network scanner
+
+B. Protocol analyzer
+
+C. Vulnerability scanner
+
+D. Honeypot
+
+> **ANSWER:** B
+
+## **27. Which type of malware requires a host program to spread?**
+
+A. Worm
+
+B. Trojan
+
+C. Rootkit
+
+D. Ransomware
+
+> **ANSWER:** B
