@@ -188,6 +188,18 @@ C. Rainbow table attack
 
 D. Birthday attack
 
+> **ANSWER:** C
+
+> **JUSTIFICATION:**
+
+> A. A password spraying is an attack that attempts commonly used passwords or a small set of passwords against multiple user accounts.
+
+> B. A credential harvesting refers to the process of maliciously collecting sensitive login credentials
+
+> C. A rainbow table attack is a method used to crack or reverse enginner hashed passwords by precomputing and storing a large table of possible password hash values and their corresponding plaintext passwords
+
+> D. 
+
 ## **15. A company has implemented a system that uses a single secure private key to encrypt and decrypt messages. What type of encryption system is this?**
 
 A. Asymmetric encryption
@@ -197,6 +209,8 @@ B. Symmetric encryption
 C. Hash function
 
 D. Digital signature
+
+> **ANSWER:** B
 
 ## **16. A security analyst is examining logs and notices a large number of HTTP GET and POST requests from an IP address that doesn't belong to the company. What type of attack is likely occurring?**
 
@@ -208,6 +222,18 @@ C. SQL injection
 
 D. Directory traversal
 
+> **ANSWER:** 
+
+> **JUSTIFICATION:**
+
+> A. A DNS poisoning is a type of cyber attack that manipulates the Domain Name System (DNS) to redirect domain name resolution requests to malicious or unauthorized IP address
+
+> B. ARP spoofing, ARP cache poisoning, or ARP poison routing, is a technique by which an attacker sends (spoofed) Address Resolution Protocol (ARP) messages onto a local area network. Generally, the aim is to associate the attacker's MAC address with the IP address of another host, such as the default gateway, causing any traffic meant for that IP address to be sent to the attacker instead.
+
+> C. It is a web security vulnerability that allows an attacker to interfere with the queries that an application makes to its database.
+
+> D. Directory traversal (also known as file path traversal) is a web security vulnerability that allows an attacker to read arbitrary files on the server that is running an application.
+
 ## **17. A DDoS attack is overwhelming the company's website. Which of the following would be the most effective way to mitigate this attack?**
 
 A. Install a more powerful server
@@ -218,4 +244,4 @@ C. Implement rate limiting
 
 D. Block all incoming traffic
 
-
+> **ANSWER:** C
