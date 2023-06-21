@@ -369,3 +369,51 @@ C. Rootkit
 D. Ransomware
 
 > **ANSWER:** B
+
+## **28. What is the main benefit of a stateful firewall over a stateless firewall?**
+
+A. It can block malicious IP addresses
+
+B. It can filter traffic based on the state of the connection
+
+C. It can prevent DDoS attacks
+
+D. It can provide VPN access for remote users
+
+> **ANSWER:** B
+
+## **29. A company is considering outsourcing its email services to a cloud provider. What type of cloud service model is it considering?**
+
+A. Infrastructure as a Service (IaaS)
+
+B. Software as a Service (SaaS)
+
+C. Platform as a Service (PaaS)
+
+D. Security as a Service (SECaaS)
+
+> **ANSWER:** B
+
+## **30. Which type of security testing involves the tester having full knowledge of the system being tested?**
+
+A. Black box testing
+
+B. Gray box testing
+
+C. White box testing
+
+D. Red team testing
+
+> **ANSWER:** C
+
+## **31. A company has implemented a policy that requires all employees to use a smart card and a PIN to access the corporate network. What type of authentication method is this?
+
+A. Biometric authentication
+
+B. Single-factor authentication
+
+C. Two-factor authentication
+
+D. Multifactor authentication
+
+> **ANSWER:** D
