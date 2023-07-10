@@ -116,13 +116,13 @@ D. Contain the compromise
 
 ## **9. Which of the following is considered an example of a technical control?**
 
-A. Security policy
+A. Security policy (operational control)
 
-B. User training
+B. User training (operational control)
 
 C. Firewall
 
-D. Background checks
+D. Background checks (managment control)
 
 > **ANSWER:** C
 
